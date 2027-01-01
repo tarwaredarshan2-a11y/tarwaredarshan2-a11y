@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Darshan
 
-<!--
-**tarwaredarshan2-a11y/tarwaredarshan2-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year Computer Science and Engineering student specializing in IoT. I'm building my foundations in Python, C++, and data structures and algorithms while growing as a backend and full-stack developer.
 
-Here are some ideas to get you started:
+I learn by building projects and exploring how software connects with AI, IoT, and cybersecurity. I value clear documentation, practical testing, and being honest about what a project does and does not do.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+- [ERI — Evidence-Based Risk Intelligence](https://github.com/tarwaredarshan2-a11y/00_ERI_Project): An academic cybersecurity triage prototype that coordinates analysis of email, files, network metadata, and endpoint logs.
+- [ResearchX](https://github.com/tarwaredarshan2-a11y/ResearchX): A local research-paper assistant for finding and reviewing source-linked evidence in selected PDFs.
+- [Little Lemon Capstone](https://github.com/tarwaredarshan2-a11y/littlelemon-capstone): A Django and Django REST Framework restaurant application built as a backend development capstone.
+
+## Currently learning
+
+Backend development, APIs, full-stack application development, and practical IoT projects.
+
+---
+
+I'm interested in internship opportunities where I can learn from an engineering team and contribute to real software.
